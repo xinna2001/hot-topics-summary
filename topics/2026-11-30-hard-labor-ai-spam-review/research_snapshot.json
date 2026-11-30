@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "topic_id": "2026-11-30-hard-labor-ai-spam-review",
+  "checked_at": "2026-11-30T20:58:42.293509+08:00",
+  "research_status": "部分核实",
+  "input": {
+    "shortlink": "https://v.douyin.com/65vrdjPW1bc/",
+    "canonical_url": "https://www.douyin.com/note/7713776969255981547",
+    "aweme_id": "7713776969255981547",
+    "aweme_type": 68,
+    "author": "Sloan.",
+    "published_at": "2026-11-30T09:54:17+08:00",
+    "image_count": 1,
+    "image_dimensions": [
+      2292,
+      1282
+    ],
+    "downloaded_image_bytes": 109160,
+    "image_sha256": "1ee01819561df18f19156d65b069c830d2d97252e4b51406a5f6470d80dca864",
+    "images_visually_read": 1,
+    "top_level_comments_returned": 7,
+    "nested_author_replies_returned": 5,
+    "comment_coverage": "only public page payload; not an independent full-comment export"
+  },
+  "original_announcement": {
+    "url": "https://x.com/yetone/status/2126916411025137941",
+    "retrieval_url": "https://api.fxtwitter.com/yetone/status/2126916411025137941",
+    "author": "yetone",
+    "published_at": "2026-11-29T13:49:23+08:00",
+    "matching_basis": "announcement text and author match the single original Douyin image",
+    "read_method": "public third-party transfer endpoint; not direct X browser reading",
+    "official_site": "https://hardlabor.ai/"
+  },
+  "official_receipts": [
+    {
+      "url": "https://hardlabor.ai/skill/SKILL.md",
+      "bytes": 17184,
+      "sha256": "c7ff86bcb1fe44b485d719056c4e69d665eb54cc6108ed457bc3900b70db7e4e",
+      "lines": 181
+    },
+    {
+      "url": "https://hardlabor.ai/skill/templates.md",
+      "bytes": 11272,
+      "sha256": "2d2fc42f981f66be651ffd583cb45748841e166effc144fdbea47859413c255d",
+      "lines": 294
+    },
+    {
+      "url": "https://hardlabor.ai/skill/scripts/labor.mjs",
+      "bytes": 28901,
+      "sha256": "f5f48728c4b3a255c24a1ab31d05b67627b4617fbb63d3e4a0fb1a60a1f49693",
+      "lines": 465
+    },
+    {
+      "url": "https://hardlabor.ai/install.md",
+      "bytes": 2386,
+      "sha256": "7c24553b87111305e8dd9e466e80ab48961ef8fca1abfc5c8252eb487fe08f5c",
+      "lines": 55
+    },
+    {
+      "url": "https://hardlabor.ai/",
+      "bytes": 79070,
+      "sha256": "b7f196e854ff37ea8b524b86b8483b649ba6cbbb7521ba7c16453f299180bda6",
+      "lines": 711
+    },
+    {
+      "url": "https://hardlabor.ai/rules",
+      "bytes": 44923,
+      "sha256": "2e96ec5751f6ea356dddc92c6df730a95e59b2c6f5bbad65b029254c865d16a9",
+      "lines": 552
+    },
+    {
+      "url": "https://hardlabor.ai/work",
+      "bytes": 48314,
+      "sha256": "2d9f62c2b912ac72b30c00385ddf2a12068ffa1dddfdd727ecb4dcc24d601080",
+      "lines": 531
+    }
+  ],
+  "public_source_scope": {
+    "files": [
+      "SKILL.md",
+      "templates.md",
+      "scripts/labor.mjs"
+    ],
+    "complete_backend_repo_confirmed": false,
+    "license_read_in_these_files": false,
+    "browser_extension_version_page_claim": "1.3.0",
+    "extension_downloaded_or_executed": false,
+    "cli_lines": 465,
+    "cli_syntax_check": "node --check PASS"
+  },
+  "source_landmarks": {
+    "config_and_http": "labor.mjs:39-63",
+    "task_and_pr_checks": "labor.mjs:101-130",
+    "pick_request": "labor.mjs:137-171",
+    "login": "labor.mjs:305-330",
+    "result_tracking": "labor.mjs:335-397",
+    "keyword_grounding": "labor.mjs:402-446"
+  },
+  "website_snapshot": {
+    "scope": "self-reported live homepage/work-page counts, not independently measured service success",
+    "accounts": 2260,
+    "service_uses": 318,
+    "posted_comments": 118,
+    "answered": 5,
+    "grounded_work": 1,
+    "following_up": 88,
+    "claimed_rates_verified": false,
+    "homepage_83_percent": "illustrative demo; not measured service success rate"
+  },
+  "showcased_pr": {
+    "url": "https://github.com/Wei-Shaw/sub2api/pull/2523",
+    "head": "7491aad24908eeda211c4bf04bc9c42fa41ac6c2",
+    "base": "876b96d204855ad1aac486b7dd39a95d377d4760",
+    "state": "open",
+    "merged": false,
+    "diff_sha256": "c2482daa783f53dad8a8d94718e1f8e397277e73df90b3b9592d018cb47969b2",
+    "changed_files_read": 2,
+    "production_or_unit_test_claims_independently_run": false
+  },
+  "offline_grounding": {
+    "method": "original deterministic ground() section in isolated vm; gh/readFileSync stubbed with frozen public PR inputs",
+    "api_requests": 0,
+    "social_posts": 0,
+    "account_reservations": 0,
+    "pr_head": "7491aad24908eeda211c4bf04bc9c42fa41ac6c2",
+    "results": [
+      {
+        "name": "published_homepage_reply",
+        "output": [
+          "得分 2（命中 2 个，其中文件 0 个，文件算双倍）",
+          "命中：preservereferences, function_call_output",
+          "结论：弱。只提到少量 diff 里的东西，读意见本身再决定 ok 还是 fail"
+        ],
+        "score": 2
+      },
+      {
+        "name": "pr_description_only_no_diff_read",
+        "output": [
+          "得分 16（命中 15 个，其中文件 1 个，文件算双倍）",
+          "命中：openai_codex_transform.go, continuation, responses, function_call_output, guaranteed, persisted, normalizeopenaipassthroughoauthbody, chatgpt, eaa450, preservereferences, needstoolcontinuation, function_call, testapplycodexoauthtransform_toolcontinuationpreservesinput, call_id, call_",
+          "结论：有据。它读了 diff，可以记 ok（前提是意见本身站得住）"
+        ],
+        "score": 16
+      },
+      {
+        "name": "generic_positive_reply",
+        "output": [
+          "得分 0（命中 0 个，其中文件 0 个，文件算双倍）",
+          "结论：无据。没提到任何只有 diff 里才有的东西，按泛泛回答记 fail"
+        ],
+        "score": 0
+      }
+    ]
+  },
+  "alternatives": [
+    {
+      "repo": "The-PR-Agent/pr-agent",
+      "url": "https://github.com/The-PR-Agent/pr-agent",
+      "legacy_alias": "qodo-ai/pr-agent",
+      "commit": "e34269a5faca6de7c5ef29b0a8eee417ee3019d0",
+      "stars_at_read": 16767,
+      "license": "MIT",
+      "files_read": [
+        "README.md",
+        "LICENSE",
+        "pr_agent/commands/pr_reviewer.py (selected relevant sections)",
+        "pr_agent/git_providers/github_provider.py (get_diff_files section)"
+      ],
+      "runtime_tested": false
+    },
+    {
+      "name": "CodeRabbit",
+      "official_docs": "https://docs.coderabbit.ai/",
+      "scope": "official overview only",
+      "runtime_tested": false,
+      "pricing_verified": false
+    }
+  ],
+  "execution_boundary": {
+    "hard_labor_installed": false,
+    "third_party_cli_full_program_executed": false,
+    "login_or_token_created": false,
+    "api_writes": 0,
+    "account_reservations": 0,
+    "social_posts": 0,
+    "external_agents_dispatched": 0,
+    "models_invoked": 0,
+    "pure_ground_function_vm_tests": 3
+  },
+  "unresolved": [
+    "Backend source and license",
+    "Actual scheduling/cooldown/follow-up implementation",
+    "Full original conversations and historic scorer/manual ok classification",
+    "Independent response and code-review quality evaluation",
+    "Consent and platform automation compliance"
+  ]
+}
